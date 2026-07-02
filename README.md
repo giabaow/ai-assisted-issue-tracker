@@ -113,4 +113,3 @@ by hand. A few concrete examples from building this:
 - Pagination and sorting on `GET /api/issues`
 - Audit log of status changes per issue
 - Swap H2 for PostgreSQL with Testcontainers-based integration tests
-# ai-assisted-issue-tracker
